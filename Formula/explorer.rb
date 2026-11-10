@@ -1,5 +1,5 @@
 class Explorer < Formula
-  release_version = "0.26.0"
+  release_version = "0.27.0"
   base_url = "https://github.com/hmerritt/explorer/releases/download"
   # base_url = "https://releases.mrrtt.me/explorer"
 
@@ -10,22 +10,22 @@ class Explorer < Formula
 
   if OS.mac? && Hardware::CPU.arm?
     url "#{base_url}/#{release_version}/explorer-#{release_version}-macos-arm64-apple-silicon.zip"
-    sha256 "2664cfe8bf7b6c3dfc41f1a31549ed962daa33cef7115faf5ca9acf3cd0cbe92"
+    sha256 "a92f31b8d2ad91df794ce02b66c12149625fe53381142277a185a3083baa813a"
   end
 
   if OS.mac? && Hardware::CPU.intel?
     url "#{base_url}/#{release_version}/explorer-#{release_version}-macos-amd64-intel.zip"
-    sha256 "d6a8bae7bb42ea935f02a997ab725ac8d6451df83bb70ae332682a0a52754fec"
+    sha256 "c9390a1d78784102919b1fab5cf5cfb994ba474f94b4fa40b8a9c5c25f8d0a34"
   end
 
   if OS.linux? && Hardware::CPU.arm?
     url "#{base_url}/#{release_version}/explorer-#{release_version}-linux-arm64.tar.gz"
-    sha256 "97258abe5c867671d90228289037a120078f82c81ff06e35ca26afed84856386"
+    sha256 "30d1b365a3a03f36eee5ed2aeaaca58ac78d9e4cacf4470b599563db512a6f9e"
   end
 
   if OS.linux? && Hardware::CPU.intel?
     url "#{base_url}/#{release_version}/explorer-#{release_version}-linux-amd64.tar.gz"
-    sha256 "d68e78f2e585a9eed28ce365b244121b785b7aaa91b9cda197838685475e01e6"
+    sha256 "e96012970cfbdda5c6e6be30cda96928b4308c369ace74e4ef6578c2fb11f053"
   end
 
   def chmod_executable(path)

@@ -1,5 +1,5 @@
 cask "explorer" do
-  release_version = "0.26.0"
+  release_version = "0.27.0"
   base_url = "https://github.com/hmerritt/explorer/releases/download"
   # base_url = "https://releases.mrrtt.me/explorer"
 
@@ -10,12 +10,12 @@ cask "explorer" do
 
   on_arm do
     url "#{base_url}/#{release_version}/explorer-#{release_version}-macos-arm64-apple-silicon.zip"
-    sha256 "2664cfe8bf7b6c3dfc41f1a31549ed962daa33cef7115faf5ca9acf3cd0cbe92"
+    sha256 "a92f31b8d2ad91df794ce02b66c12149625fe53381142277a185a3083baa813a"
   end
 
   on_intel do
     url "#{base_url}/#{release_version}/explorer-#{release_version}-macos-amd64-intel.zip"
-    sha256 "d6a8bae7bb42ea935f02a997ab725ac8d6451df83bb70ae332682a0a52754fec"
+    sha256 "c9390a1d78784102919b1fab5cf5cfb994ba474f94b4fa40b8a9c5c25f8d0a34"
   end
 
   app "Explorer.app"
