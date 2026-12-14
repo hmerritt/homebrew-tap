@@ -10,22 +10,22 @@ class Explorer < Formula
 
   if OS.mac? && Hardware::CPU.arm?
     url "#{base_url}/#{release_version}/explorer-#{release_version}-macos-arm64-apple-silicon.zip"
-    sha256 "a92f31b8d2ad91df794ce02b66c12149625fe53381142277a185a3083baa813a"
+    sha256 "c505eac906535caae67be9fd6e7259b53dc66d8ac45cc9ff5aef7638fe2cd306"
   end
 
   if OS.mac? && Hardware::CPU.intel?
     url "#{base_url}/#{release_version}/explorer-#{release_version}-macos-amd64-intel.zip"
-    sha256 "c9390a1d78784102919b1fab5cf5cfb994ba474f94b4fa40b8a9c5c25f8d0a34"
+    sha256 "9b35bafcb2f5b5ef3dff86cc88cd237b1d4954931d69519ee5aae712a7445ccd"
   end
 
   if OS.linux? && Hardware::CPU.arm?
     url "#{base_url}/#{release_version}/explorer-#{release_version}-linux-arm64.tar.gz"
-    sha256 "30d1b365a3a03f36eee5ed2aeaaca58ac78d9e4cacf4470b599563db512a6f9e"
+    sha256 "0af4de57e257fd851f6107b6ed2d6d787696d20005c1071f0b9b8091555a2ac5"
   end
 
   if OS.linux? && Hardware::CPU.intel?
     url "#{base_url}/#{release_version}/explorer-#{release_version}-linux-amd64.tar.gz"
-    sha256 "e96012970cfbdda5c6e6be30cda96928b4308c369ace74e4ef6578c2fb11f053"
+    sha256 "e632fa48e86ad7321dd15d5d1c5dc17635f8d3945de274f9994076208c0fea3d"
   end
 
   def chmod_executable(path)
