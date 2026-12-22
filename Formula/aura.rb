@@ -1,6 +1,6 @@
 class Aura < Formula
-  release_version = "1.2.0"
-  release_sha256 = "64748dc1d4e1c748cbf0f5aade2c7c771ec86368b4ac6e210ff524a5c49fcd2b"
+  release_version = "1.3.0"
+  release_sha256 = "fb6cdceab9a10d1bbec229de177231d2e28809fbe52b9c071a5f7141f9a89888"
   base_url = "https://github.com/hmerritt/aura/releases/download"
 
   name "aura"

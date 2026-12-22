@@ -1,6 +1,6 @@
 cask "aura" do
-  release_version = "1.2.0"
-  release_sha256 = "bbe1f6ebac5ab8af7dcfae95d365b86a0f8a4fb08ff983570f09449c57c72ded"
+  release_version = "1.3.0"
+  release_sha256 = "976c809784ad6efe839c60317a351af1e7a73848c9c2ce87d253b0b1636e7180"
   base_url = "https://github.com/hmerritt/aura/releases/download"
 
   name "aura"
